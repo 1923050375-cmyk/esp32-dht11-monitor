@@ -1,10 +1,10 @@
 {
   "device": "ESP32-DHT11",
-  "updated_at": "2026-12-17 08:21:38",
+  "updated_at": "2026-12-17 08:22:38",
   "latest": {
-    "time": "2026-12-17 08:21:38",
-    "temperature": 26.7,
-    "humidity": 54.9
+    "time": "2026-12-17 08:22:38",
+    "temperature": 26.4,
+    "humidity": 54.1
   },
   "history": [
     {
@@ -46,6 +46,11 @@
       "time": "2026-12-17 08:21:38",
       "temperature": 26.7,
       "humidity": 54.9
+    },
+    {
+      "time": "2026-12-17 08:22:38",
+      "temperature": 26.4,
+      "humidity": 54.1
     }
   ]
 }
